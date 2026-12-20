@@ -55,7 +55,7 @@ Plot the residuals and prediction intervals;
 Draw the phase plane;
 Draw the sensitivity surface;
 Draw the profile likelihood;
-Export every figure at publication resolution
+Export every figure 
 
 7. Stochastic simulation
 
